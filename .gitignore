@@ -1,0 +1,25 @@
+# 生成物：由 scripts/build-memory-agents.* 从 IDENTITY/USER/SOUL/MEMORY 合并而来
+memory/AGENTS.md
+
+# 本地备份（sync --fix / install --force 的产物）
+.backup/
+*.bak
+*.bak-*
+
+# 运行时产物
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+.DS_Store
+Thumbs.db
+
+# 密钥：这类文件永远不进仓库
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+.credentials*
+secrets/
